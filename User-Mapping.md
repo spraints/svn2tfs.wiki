@@ -6,8 +6,8 @@ Below is an example of the mapping document.  You need to create a file with the
 
     <?xml version="1.0"?>
     <ArrayOfUserMap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-    <UserMap>
-    <SvnUserName>svnusername</SvnUserName>
-    <TfsUserName>tfsusername</TfsUserName>
-    </UserMap>
+        <UserMap>
+            <SvnUserName>svnusername</SvnUserName>
+            <TfsUserName>tfsusername</TfsUserName>
+        </UserMap>
     </ArrayOfUserMap>
